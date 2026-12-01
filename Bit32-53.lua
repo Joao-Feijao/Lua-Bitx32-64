@@ -1,7 +1,6 @@
 local select = select
 local MASK32 = 0xFFFFFFFF
 
-print (package.path, require("Bitx32-64"))
 local bit32 = {
     rshift = function(x, disp)
         return ((x & MASK32) >> disp) & MASK32
